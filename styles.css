@@ -134,8 +134,8 @@ body {
   width: auto;
 }
 
-.logo-uncisal {
-  height: 50px; /* Aumenta ligeiramente o tamanho do logo da Uncisal */
+.brand-container .logo-cer {
+  height: 60px; /* Aumenta o tamanho do logo da CER III */
 }
 
 .progress-wrap {
